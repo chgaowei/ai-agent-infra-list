@@ -56,7 +56,7 @@ Classification is a snapshot of 2026. Projects may fit more than one bucket; we 
 - Agent-to-client / IDE: [Zed ACP](https://github.com/zed-industries/agent-client-protocol)
 - Commerce & payments: [AP2](https://github.com/google-agentic-commerce/AP2) · [Agentic Commerce Protocol](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol)
 - Frameworks & orchestration: [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) · [Google ADK](https://github.com/google/adk-python) · [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python) · [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) · [LangGraph](https://github.com/langchain-ai/langgraph) · [LangChain](https://github.com/langchain-ai/langchain) · [LlamaIndex](https://github.com/run-llama/llama_index) · [Agno](https://github.com/agno-agi/agno) · [Pydantic AI](https://github.com/pydantic/pydantic-ai) · [Mastra](https://github.com/mastra-ai/mastra) · [Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) · [Strands](https://github.com/strands-agents/sdk-python) · [Haystack](https://github.com/deepset-ai/haystack) · [DSPy](https://github.com/stanfordnlp/dspy) · [Inngest](https://github.com/inngest/inngest) · [Prefect](https://github.com/PrefectHQ/prefect) · [TEN-Agent](https://github.com/TEN-framework/ten-framework) · [AgentStack](https://github.com/agentstack-ai/AgentStack)
-- Multi-agent: [CrewAI](https://github.com/crewAIInc/crewAI) · [CAMEL](https://github.com/camel-ai/camel) · [MetaGPT](https://github.com/FoundationAgents/MetaGPT) (also LangGraph / Microsoft Agent Framework)
+- Multi-agent: [CrewAI](https://github.com/crewAIInc/crewAI) · [CAMEL](https://github.com/camel-ai/camel) · [MetaGPT](https://github.com/FoundationAgents/MetaGPT) · [Agent Swarm](https://github.com/desplega-ai/agent-swarm) (also LangGraph / Microsoft Agent Framework)
 - Memory & RAG: [mem0](https://github.com/mem0ai/mem0) · [Graphiti](https://github.com/getzep/graphiti) · [Letta](https://github.com/letta-ai/letta) · [RAGFlow](https://github.com/infiniflow/ragflow) · [Cognee](https://github.com/topoteretes/cognee) · [DB-GPT](https://github.com/eosphoros-ai/DB-GPT) · [GraphRAG](https://github.com/microsoft/graphrag) · [fast-graphrag](https://github.com/circlemind-ai/fast-graphrag) · [LightRAG](https://github.com/HKUDS/LightRAG) · [nano-graphrag](https://github.com/gusye1234/nano-graphrag) · [Milvus](https://github.com/milvus-io/milvus) · [Weaviate](https://github.com/weaviate/weaviate) · [Chroma](https://github.com/chroma-core/chroma)
 - Browser & computer use: [Scrapeless](https://github.com/scrapeless-ai) · [browser-use](https://github.com/browser-use/browser-use) · [Skyvern](https://github.com/Skyvern-AI/skyvern) · [Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM) · [Crawlee](https://github.com/apify/crawlee) · [Browserless](https://github.com/browserless/browserless) · [AgentQL](https://github.com/tinyfish-io/agentql)
 - Runtimes, sandboxes & gateways: [Daytona](https://github.com/daytonaio/daytona) · [E2B](https://github.com/e2b-dev/E2B) · [SandBase Harness](https://github.com/sandbaseai/sandbase-harness) · [Bifrost](https://github.com/maximhq/bifrost) · [YYLO](https://github.com/yylo-dev/yylo) · [goose](https://github.com/block/goose) · [agentgateway](https://github.com/agentgateway/agentgateway)
@@ -378,6 +378,12 @@ GitHub repository: [https://github.com/camel-ai/camel](https://github.com/camel-
 Multi-agent "software company" pattern: one-line requirement in, roles (PM / architect / engineer) and SOPs out. Repository moved from `geekan/MetaGPT` to FoundationAgents/MetaGPT.
 
 GitHub repository: [https://github.com/FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT)
+
+### Agent Swarm
+
+Self-hosted company agent system where one lead agent routes work from chat, Git, and email to specialist workers in isolated Docker containers.
+
+GitHub repository: [https://github.com/desplega-ai/agent-swarm](https://github.com/desplega-ai/agent-swarm)
 
 Also see: [LangGraph](#langgraph), [Microsoft Agent Framework](#microsoft-agent-framework), [Agno](#agno-formerly-phidata).
 
